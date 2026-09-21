@@ -2,6 +2,8 @@
 
 Welcome to the **IntegrationEngine** documentation hub. This wiki contains comprehensive guides for understanding, using, and contributing to the bundle.
 
+> **Last updated:** 2026-09-21 — All pages fully synced and accessible
+
 ## 📚 Documentation Index
 
 ### Core Topics
