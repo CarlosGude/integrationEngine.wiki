@@ -34,7 +34,7 @@ Welcome to the **IntegrationEngine** documentation hub. This wiki contains compr
 - **GitHub Repository** — [CarlosGude/integrationEngine](https://github.com/CarlosGude/integrationEngine)
 - **Packagist** — [carlosgude/integration-engine](https://packagist.org/packages/carlosgude/integration-engine)
 - **Issue Tracker** — [GitHub Issues](https://github.com/CarlosGude/integrationEngine/issues)
-- **Latest Release** — [v7.0.1](https://github.com/CarlosGude/integrationEngine/releases/tag/v7.0.1)
+- **Latest Release** — [v7.0.2](https://github.com/CarlosGude/integrationEngine/releases/tag/v7.0.2)
 
 ---
 
