@@ -18,11 +18,11 @@ Welcome to the **IntegrationEngine** documentation hub. This wiki contains compr
 - **[[Webhooks|Webhooks]]** — Receiving webhooks from external platforms, signature verification, idempotency
 
 ### Upgrade Guides
-- **[[Upgrade-7.0|Upgrade to v7.0]]** — Breaking changes: client registration, middleware pipeline, request middleware, connection resolver
-- **[[Upgrade-6.0|Upgrade to v6.0]]** — Migration guide from v5.x
-- **[[Upgrade-5.1|Upgrade to v5.1]]** — What's new in v5.1
-- **[[Upgrade-5.0|Upgrade to v5.0]]** — Breaking changes from v4.x
-- **[[Upgrade-4.0|Upgrade to v4.0]]** — Early major version migration
+- **[[Upgrade-7.0|Upgrade v7.0]]** — Breaking changes: client registration, middleware pipeline, request middleware, connection resolver
+- **[[Upgrade-6.0|Upgrade v6.0]]** — Migration guide from v5.x
+- **[[Upgrade-5.1|Upgrade v5.1]]** — What's new in v5.1
+- **[[Upgrade-5.0|Upgrade v5.0]]** — Breaking changes from v4.x
+- **[[Upgrade-4.0|Upgrade v4.0]]** — Early major version migration
 
 ### Vision & Roadmap
 - **[[Roadmap|Roadmap]]** — Future plans, features in progress, and strategic direction
