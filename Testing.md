@@ -402,7 +402,7 @@ a temporary project directory. No kernel boot needed.
 
 ## Webhook suites
 
-Cover inbound webhook processing in `tests/Infrastructure/Webhook/` — signature verification, event mapping and idempotency. See **[WEBHOOK.md](./WEBHOOK.md)** for comprehensive webhook documentation.
+Cover inbound webhook processing in `tests/Infrastructure/Webhook/` — signature verification, event mapping and idempotency. See **[WEBHOOK.md](https://github.com/CarlosGude/integrationEngine/wiki/Webhooks)** for comprehensive webhook documentation.
 
 | Suite | What it covers |
 |------|-----------------|

@@ -2,7 +2,7 @@
 
 Tap into integration lifecycle events for logging, metrics, debugging, and observability.
 
-**Quick start:** See [OBSERVABILITY.md](./OBSERVABILITY.md) for ready-made helpers (recommended).
+**Quick start:** See [OBSERVABILITY.md](https://github.com/CarlosGude/integrationEngine/wiki/Observability) for ready-made helpers (recommended).
 
 ---
 

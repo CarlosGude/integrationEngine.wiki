@@ -186,6 +186,6 @@ integrations:
 
 For questions or issues during upgrade, consult:
 
-- Architecture documentation: [`ARCHITECTURE.md`](./ARCHITECTURE.md)
-- Middleware and clients: [`docs/advanced/architecture/clients.md`](./docs/advanced/architecture/clients.md)
+- Architecture documentation: [`ARCHITECTURE.md`](https://github.com/CarlosGude/integrationEngine/wiki/Architecture)
+- Middleware and clients: [`docs/advanced/architecture/clients.md`](https://github.com/CarlosGude/integrationEngine/blob/main/docs/advanced/architecture/clients.md)
 - GitHub discussions: [IntegrationEngine discussions](https://github.com/carlosgude/integrationengine/discussions)

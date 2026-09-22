@@ -1,6 +1,6 @@
 # Upgrading from v5.0 to v5.1
 
-> **Superseded in 6.0.** The multi-platform pieces described here — `WebhookPlatform`, `WebhookPlatformConfig`, `WebhookPlatformRegistry`, `MultiPlatformWebhookController` — and the shipped Shopify and WooCommerce classes were removed in 6.0. See [UPGRADE-6.0.md](./UPGRADE-6.0.md). The rest of this guide is kept as the record of what 5.1 introduced.
+> **Superseded in 6.0.** The multi-platform pieces described here — `WebhookPlatform`, `WebhookPlatformConfig`, `WebhookPlatformRegistry`, `MultiPlatformWebhookController` — and the shipped Shopify and WooCommerce classes were removed in 6.0. See [UPGRADE-6.0.md](https://github.com/CarlosGude/integrationEngine/wiki/Upgrade-6.0). The rest of this guide is kept as the record of what 5.1 introduced.
 
 This guide covers the enhancements in v5.1 and how to migrate your webhook integrations.
 
@@ -162,7 +162,7 @@ To adopt v5.1 features:
 
 ### Options A and B (removed in 6.0)
 
-v5.1 offered two routes here: a built-in platform (Shopify or WooCommerce) and a custom `WebhookPlatformConfig` registered under the `integration_engine.webhook_platform` tag. Both are gone in 6.0, along with the platform registry and the multi-platform controller — see [UPGRADE-6.0.md](./UPGRADE-6.0.md) for what replaces them.
+v5.1 offered two routes here: a built-in platform (Shopify or WooCommerce) and a custom `WebhookPlatformConfig` registered under the `integration_engine.webhook_platform` tag. Both are gone in 6.0, along with the platform registry and the multi-platform controller — see [UPGRADE-6.0.md](https://github.com/CarlosGude/integrationEngine/wiki/Upgrade-6.0) for what replaces them.
 
 
 ### Option C: Enable Async Processing
@@ -250,7 +250,7 @@ echo "DLQ size: {$metrics['dlq_count']}";
 
 For questions or issues:
 
-- Complete guide: [`WEBHOOK.md`](./WEBHOOK.md)
-- Architecture decisions: [`docs/adr/`](./docs/adr/)
-- Performance tuning: [`docs/advanced/debugging.md`](./docs/advanced/debugging.md)
+- Complete guide: [`WEBHOOK.md`](https://github.com/CarlosGude/integrationEngine/wiki/Webhooks)
+- Architecture decisions: [`docs/adr/`](https://github.com/CarlosGude/integrationEngine/tree/main/docs/adr)
+- Performance tuning: [`docs/advanced/debugging.md`](https://github.com/CarlosGude/integrationEngine/blob/main/docs/advanced/debugging.md)
 - GitHub discussions: [IntegrationEngine discussions](https://github.com/carlosgude/integrationengine/discussions)

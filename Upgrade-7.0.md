@@ -26,7 +26,7 @@ integration_engine:
       client: graphql  # ✅ Auto-wired per-integration
 ```
 
-**Migration guide:** See [MIGRATION-v7-client-registration.md](https://github.com/CarlosGude/integrationEngine/blob/main/MIGRATION-v7-client-registration.md).
+**Migration guide:** See [MIGRATION-v7-client-registration.md](https://github.com/CarlosGude/integrationEngine/blob/main/docs/MIGRATION-v7-client-registration.md).
 
 ---
 
@@ -205,8 +205,8 @@ This is a major release. **No backwards compatibility shims** for `client_servic
 
 ## Further Reading
 
-- [MIGRATION-v7-client-registration.md](https://github.com/CarlosGude/integrationEngine/blob/main/MIGRATION-v7-client-registration.md) — detailed client migration
-- [DOCUMENTATION.md](https://github.com/CarlosGude/integrationEngine/blob/main/DOCUMENTATION.md) → *Middleware Pipeline* section
-- [DOCUMENTATION.md](https://github.com/CarlosGude/integrationEngine/blob/main/DOCUMENTATION.md) → *Connection Resolver* section
-- [DOCUMENTATION.md](https://github.com/CarlosGude/integrationEngine/blob/main/DOCUMENTATION.md) → *Request Middleware* section
+- [MIGRATION-v7-client-registration.md](https://github.com/CarlosGude/integrationEngine/blob/main/docs/MIGRATION-v7-client-registration.md) — detailed client migration
+- [DOCUMENTATION.md](https://github.com/CarlosGude/integrationEngine/blob/main/docs/DOCUMENTATION.md) → *Middleware Pipeline* section
+- [DOCUMENTATION.md](https://github.com/CarlosGude/integrationEngine/blob/main/docs/DOCUMENTATION.md) → *Connection Resolver* section
+- [DOCUMENTATION.md](https://github.com/CarlosGude/integrationEngine/blob/main/docs/DOCUMENTATION.md) → *Request Middleware* section
 - [CHANGELOG.md](https://github.com/CarlosGude/integrationEngine/blob/main/CHANGELOG.md) → v7.0.0 and v7.0.1 entries

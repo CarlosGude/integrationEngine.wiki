@@ -188,6 +188,6 @@ If you're adding webhooks to an existing integration:
 
 For questions or issues during upgrade:
 
-- Complete guide: [`WEBHOOK.md`](./WEBHOOK.md)
-- Architecture: [`docs/adr/0009-inbound-webhooks.md`](./docs/adr/0009-inbound-webhooks.md)
+- Complete guide: [`WEBHOOK.md`](https://github.com/CarlosGude/integrationEngine/wiki/Webhooks)
+- Architecture: [`docs/adr/0009-inbound-webhooks.md`](https://github.com/CarlosGude/integrationEngine/blob/main/docs/adr/0009-inbound-webhooks.md)
 - GitHub discussions: [IntegrationEngine discussions](https://github.com/carlosgude/integrationengine/discussions)
