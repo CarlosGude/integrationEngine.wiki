@@ -5,6 +5,7 @@
 - [[Getting-Started]]
 
 ### Current guides
+- [[Developer-Guide]]
 - [[Architecture]]
 - [[Testing]]
 - [[Lifecycle-Events]]
