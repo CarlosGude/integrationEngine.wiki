@@ -1,25 +1,24 @@
-## 📚 IntegrationEngine Docs
+## IntegrationEngine Docs
 
-### Getting Started
+### Start
 - [[Home]]
 - [[Getting-Started]]
 
-### Learn
+### Current guides
 - [[Architecture]]
 - [[Testing]]
-- [[Contributing]]
-
-### Features
 - [[Lifecycle-Events]]
 - [[Observability]]
 - [[Webhooks]]
+- [[Contributing]]
+- [[Roadmap]]
 
-### Upgrade Guides
+### Historical upgrades
 - [[Upgrade-7.0]]
 - [[Upgrade-6.0]]
 - [[Upgrade-5.1]]
 - [[Upgrade-5.0]]
 - [[Upgrade-4.0]]
 
-### Roadmap
-- [[Roadmap]]
+### Canonical docs
+- [Documentation index](https://github.com/CarlosGude/integrationEngine/blob/main/docs/DOCUMENTATION.md)
