@@ -15,7 +15,7 @@ The **canonical documentation lives in the repository** and is validated togethe
 
 ## Current release
 
-Latest tagged release: **v8.0.3**.
+Latest tagged release: [v9.0.0](https://github.com/CarlosGude/integrationEngine/releases/tag/v9.0.0). See [README.md](https://github.com/CarlosGude/integrationEngine/blob/main/README.md) for the release marker kept in sync with each tag.
 
 Requirements: PHP 8.2+ and Symfony 6.4 / 7.x / 8.x.
 

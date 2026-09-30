@@ -15,6 +15,7 @@
 - [[Roadmap]]
 
 ### Historical upgrades
+- [[Upgrade-8.0]]
 - [[Upgrade-7.0]]
 - [[Upgrade-6.0]]
 - [[Upgrade-5.1]]
