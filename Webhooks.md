@@ -2,8 +2,8 @@
 
 The current webhook API is documented in:
 
-- [WEBHOOK.md](https://github.com/CarlosGude/integrationEngine/blob/main/docs/WEBHOOK.md)
-- [v8 webhook contract notes](https://github.com/CarlosGude/integrationEngine/blob/main/docs/webhooks-v8.md)
+- [webhook.md](https://github.com/CarlosGude/integrationEngine/blob/main/docs/webhook.md)
+- [Webhook compatibility notes](https://github.com/CarlosGude/integrationEngine/blob/main/docs/webhook-compatibility-notes.md)
 - [ADR 0016](https://github.com/CarlosGude/integrationEngine/blob/main/docs/adr/0016-generic-webhooks-and-application-idempotency.md)
 
 ## Current v8 boundary

@@ -2,8 +2,8 @@
 
 Testing and quality documentation is maintained in the repository:
 
-- [Testing guide](https://github.com/CarlosGude/integrationEngine/blob/main/docs/TESTING.md)
-- [Quality gates](https://github.com/CarlosGude/integrationEngine/blob/main/docs/advanced/QUALITY.md)
+- [Testing guide](https://github.com/CarlosGude/integrationEngine/blob/main/docs/testing.md)
+- [Quality gates](https://github.com/CarlosGude/integrationEngine/blob/main/docs/advanced/quality.md)
 - [Quality audit](https://github.com/CarlosGude/integrationEngine/blob/main/docs/quality-audit.md)
 
 ## Main commands

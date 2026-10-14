@@ -2,6 +2,6 @@
 
 Historical migration guide:
 
-[docs/UPGRADE-5.0.md](https://github.com/CarlosGude/integrationEngine/blob/main/docs/UPGRADE-5.0.md)
+[docs/upgrade-5.0.md](https://github.com/CarlosGude/integrationEngine/blob/main/docs/upgrade-5.0.md)
 
 The repository version is canonical.

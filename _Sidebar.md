@@ -23,4 +23,4 @@
 - [[Upgrade-4.0]]
 
 ### Canonical docs
-- [Documentation index](https://github.com/CarlosGude/integrationEngine/blob/main/docs/DOCUMENTATION.md)
+- [Documentation index](https://github.com/CarlosGude/integrationEngine/blob/main/docs/documentation.md)

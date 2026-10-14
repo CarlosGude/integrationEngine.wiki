@@ -2,7 +2,7 @@
 
 The canonical architecture description is maintained in:
 
-- [ARCHITECTURE.md](https://github.com/CarlosGude/integrationEngine/blob/main/docs/ARCHITECTURE.md)
+- [architecture.md](https://github.com/CarlosGude/integrationEngine/blob/main/docs/architecture.md)
 - [Architecture client reference](https://github.com/CarlosGude/integrationEngine/blob/main/docs/advanced/architecture/clients.md)
 - [ADR index](https://github.com/CarlosGude/integrationEngine/blob/main/docs/adr/README.md)
 

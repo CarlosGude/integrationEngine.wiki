@@ -4,7 +4,7 @@ Want to understand IntegrationEngine from end to end rather than look up one fea
 
 Read the canonical long-form guide in the repository:
 
-[docs/DEVELOPER-GUIDE.md](https://github.com/CarlosGude/integrationEngine/blob/main/docs/DEVELOPER-GUIDE.md)
+[docs/developer-guide.md](https://github.com/CarlosGude/integrationEngine/blob/main/docs/developer-guide.md)
 
 The guide explains the bundle as one coherent system: architecture, configuration, actions, mapping, clients, authentication, caching, runtime connections, middleware, batching, resilience, security, lifecycle events, observability, profiler, webhooks, generators, extension points, testing, quality gates and production sharp edges.
 

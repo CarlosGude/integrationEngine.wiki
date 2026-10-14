@@ -24,4 +24,4 @@ Generate an integration shell and first action with:
 php bin/console make:integration MyApi GetEmployee
 ```
 
-For the current configuration model, client types and runtime flow, use the [canonical documentation index](https://github.com/CarlosGude/integrationEngine/blob/main/docs/DOCUMENTATION.md).
+For the current configuration model, client types and runtime flow, use the [canonical documentation index](https://github.com/CarlosGude/integrationEngine/blob/main/docs/documentation.md).

@@ -2,8 +2,8 @@
 
 Current lifecycle events and their scalar metadata are documented in:
 
-- [LIFECYCLE.md](https://github.com/CarlosGude/integrationEngine/blob/main/docs/LIFECYCLE.md)
-- [Observability guide](https://github.com/CarlosGude/integrationEngine/blob/main/docs/OBSERVABILITY.md)
+- [lifecycle.md](https://github.com/CarlosGude/integrationEngine/blob/main/docs/lifecycle.md)
+- [Observability guide](https://github.com/CarlosGude/integrationEngine/blob/main/docs/observability.md)
 
 ## Current event set
 

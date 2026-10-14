@@ -2,8 +2,8 @@
 
 The maintained observability documentation lives in:
 
-- [OBSERVABILITY.md](https://github.com/CarlosGude/integrationEngine/blob/main/docs/OBSERVABILITY.md)
-- [Lifecycle events](https://github.com/CarlosGude/integrationEngine/blob/main/docs/LIFECYCLE.md)
+- [observability.md](https://github.com/CarlosGude/integrationEngine/blob/main/docs/observability.md)
+- [Lifecycle events](https://github.com/CarlosGude/integrationEngine/blob/main/docs/lifecycle.md)
 - [Profiler/debugging](https://github.com/CarlosGude/integrationEngine/blob/main/docs/advanced/debugging.md)
 
 ## Recommended Symfony integration
